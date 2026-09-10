@@ -1,15 +1,23 @@
-# (ICCV 25)MonoFusion: Sparse-View 4D Reconstruction via Monocular Fusion
-**[Project Page](https://ImNotPrepared.github.io/research/25_DSR/index.html) | [Arxiv](https://arxiv.org/abs/2507.23782) | [Data](https://drive.google.com/drive/folders/18H8OOOZLv7OmOen8pGbSLWwu8AvZAZro?usp=sharing) | [Data Trajectory](https://drive.google.com/drive/folders/14nhODk5jwPc92pwzjgHoRWO8wVMt-2kK?usp=drive_link)**
+# MonoFusion: Sparse-View 4D Reconstruction via Monocular Fusion
+**[Project Page](https://z1hanw.github.io/research/25_DSR/) | [Arxiv](https://arxiv.org/abs/2507.23782) | [Data](https://drive.google.com/drive/folders/18H8OOOZLv7OmOen8pGbSLWwu8AvZAZro?usp=sharing) | [Data Trajectory](https://drive.google.com/drive/folders/14nhODk5jwPc92pwzjgHoRWO8wVMt-2kK?usp=drive_link)**
 
-[Zihan Wang](https://imnotprepared.github.io/), [Jeff Tan](https://jefftan969.github.io/), [Tarasha Khurana](https://www.cs.cmu.edu/~tkhurana/)\*, [Neehar Peri](https://www.neeharperi.com)\*, [Deva Ramanan](https://www.cs.cmu.edu/~deva/)
+[Zihan Wang](https://z1hanw.github.io/), [Jeff Tan](https://jefftan969.github.io/), [Tarasha Khurana](https://www.cs.cmu.edu/~tkhurana/)\*, [Neehar Peri](https://www.neeharperi.com)\*, [Deva Ramanan](https://www.cs.cmu.edu/~deva/)
 
 Carnegie Mellon University
 
 \* Equal Contribution
 
+**2025 IEEE/CVF International Conference on Computer Vision (ICCV) (2025), pp. 8252–8263.**
+
+## Research overview
+
+MonoFusion reconstructs dynamic 4D scenes from sparse-view videos captured by four static cameras. It aligns monocular geometry and motion estimates across views and time, using depth priors and semantic features to initialize reconstruction. The paper evaluates novel-view synthesis on Panoptic Studio and ExoRecon, a subset of Ego-Exo4D. The input is synchronized multi-camera video with known camera parameters; monocular fusion describes the reconstruction strategy.
+
+Foreground-mask errors and long occlusions can impair reconstruction. See [the paper](https://openaccess.thecvf.com/content/ICCV2025/html/Wang_MonoFusion_Sparse-View_4D_Reconstruction_via_Monocular_Fusion_ICCV_2025_paper.html) for evaluation protocols and limitations.
+
 ## Installation
 ```bash
-git clone --recursive https://github.com/MonoFusion/MonoFusion.git
+git clone --recursive https://github.com/Z1hanW/MonoFusion.git
 cd MonoFusion
 conda create -n monofusion python=3.10
 conda activate monofusion
@@ -57,14 +65,14 @@ bash vis.sh ./results_<SEQ_NAME>/<RUN_NAME> 7007
 
 ## Citation
 If you find our data, code processing, or project useful, please kindly consider citing our work: 
-```
-@InProceedings{Wang_2025_ICCV,
-    author    = {Wang, Zihan and Tan, Jeff and Khurana, Tarasha and Peri, Neehar and Ramanan, Deva},
-    title     = {MonoFusion: Sparse-View 4D Reconstruction via Monocular Fusion},
-    booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
-    month     = {October},
-    year      = {2025},
-    pages     = {8252-8263}
+```bibtex
+@inproceedings{wang2025monofusion,
+  title={Monofusion: Sparse-view 4d reconstruction via monocular fusion},
+  author={Wang, Zihan and Tan, Jeff and Khurana, Tarasha and Peri, Neehar and Ramanan, Deva},
+  booktitle={2025 IEEE/CVF International Conference on Computer Vision (ICCV)},
+  pages={8252--8263},
+  year={2025},
+  organization={IEEE}
 }
 ```
 
