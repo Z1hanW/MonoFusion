@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated research paper."
+title: "MonoFusion research implementation"
+type: software
+authors:
+  - family-names: "Wang"
+    given-names: "Zihan"
+  - family-names: "Tan"
+    given-names: "Jeff"
+  - family-names: "Khurana"
+    given-names: "Tarasha"
+  - family-names: "Peri"
+    given-names: "Neehar"
+  - family-names: "Ramanan"
+    given-names: "Deva"
+repository-code: "https://github.com/Z1hanW/MonoFusion"
+preferred-citation:
+  type: conference-paper
+  title: "MonoFusion: Sparse-View 4D Reconstruction via Monocular Fusion"
+  authors:
+    - family-names: "Wang"
+      given-names: "Zihan"
+    - family-names: "Tan"
+      given-names: "Jeff"
+    - family-names: "Khurana"
+      given-names: "Tarasha"
+    - family-names: "Peri"
+      given-names: "Neehar"
+    - family-names: "Ramanan"
+      given-names: "Deva"
+  year: 2025
+  url: "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_MonoFusion_Sparse-View_4D_Reconstruction_via_Monocular_Fusion_ICCV_2025_paper.html"
+  collection-title: "2025 IEEE/CVF International Conference on Computer Vision (ICCV)"
+  doi: "10.1109/ICCV51701.2025.00773"
+  start: 8252
+  end: 8263
